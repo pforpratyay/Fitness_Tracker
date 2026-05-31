@@ -39,7 +39,7 @@ const Dashboard = () => {
 
   const totalBurned:number=todayActivities.reduce((sum,item)=>sum+(item.calories || 0),0)
 
-  const motivation = getMotivationalMessage( totalCalories,DAILY_CALORIE_LIMIT)
+  const motivation = getMotivationalMessage( totalCalories, totalActiveMinutes,DAILY_CALORIE_LIMIT,)
   return (
     <div className="page-container">
       {/* Header */}
